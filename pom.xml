@@ -193,6 +193,12 @@
         <groupId>io.debezium</groupId>
         <artifactId>debezium-core</artifactId>
         <version>${debezium.version}</version>
+        <exclusions>
+          <exclusion>
+            <groupId>com.fasterxml.jackson.datatype</groupId>
+            <artifactId>jackson-datatype-jsr310</artifactId>
+          </exclusion>
+        </exclusions>
       </dependency>
       <dependency>
         <groupId>com.google.guava</groupId>
