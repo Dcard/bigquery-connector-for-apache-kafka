@@ -109,8 +109,8 @@
     <debezium.version>2.3.0.Final</debezium.version>
     <jackson.version>2.22.3</jackson.version>
     <jetty.version>9.4.57.v20241219</jetty.version>
-    <kafka.version>3.9.2</kafka.version>
-    <kafka.scala.version>2.12</kafka.scala.version>
+    <kafka.version>4.2.2</kafka.version>
+    <kafka.scala.version>2.13</kafka.scala.version>
     <slf4j.version>1.7.26</slf4j.version>
     <caffeine.version>2.8.6</caffeine.version>
     <de.huxhorn.sulky.ulid.version>8.3.0</de.huxhorn.sulky.ulid.version>
